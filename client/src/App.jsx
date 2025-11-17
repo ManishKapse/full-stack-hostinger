@@ -4,7 +4,7 @@ import './App.css'
 function App() {
   const [message, setMessage] = useState("")
   useEffect(() => {
-    fetch('http://localhost:4000/api/message')
+    fetch('http://72.60.220.192:4000/api/message')
     .then((res)=> res.json())
     .then((data)=> setMessage(data.message))
     .catch((error)=> console.error('Error fetching message:', error));
